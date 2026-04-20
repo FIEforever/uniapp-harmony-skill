@@ -1,0 +1,43 @@
+# uni-app build outputs
+unpackage/
+node_modules/
+.hbuilderx/
+
+# HarmonyOS build outputs
+harmonyOS/
+.gradle/
+build/
+*.hap
+*.app
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Test
+coverage/
